@@ -10,3 +10,6 @@ Each of the subheader types is reflected in an interface and implementation. To 
 |Text           |Table A-6          |                              |                                  |
 |Data Extension |Table A-8          |NitfDataExtensionSegmentHeader|NitfDataExtensionSegmentHeaderImpl|
 
+The implementations of most segments extends AbstractCommonNitfSegment. AbstractCommonNitfSegment extends AbstractNitfSegment.
+
+The interfaces of most segments extend CommonNitfSegment.
