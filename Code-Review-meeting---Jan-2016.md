@@ -33,4 +33,4 @@ The API version of that is about what the "high level" API will be for adding or
 I have some really large test files from the JITC RSM set - 90MB each. Github warns on committing those, and suggests LFS. 100MB is apparently the hard limit, and we'll eventually want to have very large tests (if only to check we don't blow up on them, but there will likely be functionality that requires multi GB tests). Is LFS OK? I think I'll split shared-test-resources off into a separate repo, and have a dependency on a fixed (not snapshot) release. At least the RSM files will zip up really well.
 
 # Parser variations
-We have slotted parser variations to pull out just about any combination of headers and data. Are they really worth keeping?
+We have slotted parser variations to pull out just about any combination of headers and data. Are they really worth keeping? Perhaps we can have a constructor that takes a enumeration set (flags) to specify behaviour?
