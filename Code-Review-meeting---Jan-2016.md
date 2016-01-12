@@ -20,7 +20,7 @@ I can live with the basic header stuff (IEnumerable instead of List, perhaps), b
 ## Generating default structures
 It is very optimistic to hope that a user can get a sensible structure without something to work from. The most likely case is probably an existing file, which we can handle. However there might be cases where its desirable to construct a NITF file from something else (like an image in another format). If we are going to be able to add TRE or additional segments, they have to come from something.
 
-I considered providing an XML structure to read, but in the end, "give me sensible defaults" looks better. In terms of API, I've implemented a static method: https://github.com/bradh/imaging-nitf/blob/writehacks/core/src/main/java/org/codice/imaging/nitf/core/Nitf.java#L459 but that isn't sitting well. Perhaps a constructor would be better, or just making sure initial values are always sensible (which might get tricky in the NITF 2.10 to 2.11 transition)? 
+I considered providing an XML structure to read, but in the end, "give me sensible defaults" looks better. In terms of API, I've implemented a static method: https://github.com/bradh/imaging-nitf/blob/writehacks/core/src/main/java/org/codice/imaging/nitf/core/Nitf.java#L471 but that isn't sitting well. Perhaps a constructor would be better, or just making sure initial values are always sensible (which might get tricky in the NITF 2.10 to 2.11 transition)? 
 
 **Update:** On merging the IMG-50 changes, it gets really ugly because the interfaces can't contain static factory methods or constructors. So we'll likely need to introduce factory classes.
 
