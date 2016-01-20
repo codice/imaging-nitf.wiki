@@ -10,6 +10,6 @@
 * [IMG-72](https://codice.atlassian.net/browse/IMG-72) - Automate rendering tests
 * [IMG-74](https://codice.atlassian.net/browse/IMG-74) - Multi-band Band sequential
 
-# Version 0.4 
+# Version 0.4 (or later)
 * [IMG-19](https://codice.atlassian.net/browse/IMG-19) - Full NITF JPEG support (Epic?)
 * Add support for creating and modifying NITF files.
