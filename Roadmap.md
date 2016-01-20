@@ -11,5 +11,5 @@
 * [IMG-74](https://codice.atlassian.net/browse/IMG-74) - Multi-band Band sequential
 
 # Version 0.4 
-* [IMG-19](https://codice.atlassian.net/browse/IMG-19) - Full NITF JPEG support
+* [IMG-19](https://codice.atlassian.net/browse/IMG-19) - Full NITF JPEG support (Epic?)
 * Add support for creating and modifying NITF files.
