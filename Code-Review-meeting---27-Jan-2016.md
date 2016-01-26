@@ -26,7 +26,13 @@ That will produce reasonably large jars, and will be really slow to check out th
 -rw-rw-r-- 1 bradh bradh 820K Jan 26 19:43 NitfRSMJITC/target/NitfRSMJITC-0.1-SNAPSHOT.jar
 </pre>
 
-Would like to discuss how to push this into Codice infrastructure, and switching to using that in 0.3.
+Would like to discuss how to push this into Codice infrastructure, and switching to using that in 0.3. This will remove the "shared test resources" module from imaging-nitf.
+
+Stuff still to be added:
+* Some samples from AFRL (big, will just do a few)
+* The JITC JPEG2000 set
+* A few files from GDAL, PDAL, Nitro, VTS.
+
 
 # 0.3 Changes
 * [https://github.com/codice/imaging-nitf/wiki/Roadmap](Roadmap) for what is notionally 0.3.
